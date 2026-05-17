@@ -1,0 +1,16 @@
+/* ZipShorts blocking rules — edit this file to update selectors without releasing a new app */
+
+/* Shorts tab in bottom nav */
+ytm-pivot-bar-renderer ytm-pivot-bar-item-renderer:has(a[href*='/shorts']),
+/* Shorts shelves on home feed */
+ytm-reel-shelf-renderer,
+ytm-shorts-shelf-renderer,
+/* Short-flagged video thumbnails */
+ytm-video-with-context-renderer[is-short],
+ytm-compact-video-renderer[is-short],
+/* Shorts badge overlay on thumbnails */
+ytm-thumbnail-overlay-time-status-renderer[data-style='SHORTS'],
+/* Shorts chip in search filters */
+ytm-chip-cloud-chip-renderer:has(a[href*='/shorts']) {
+    display: none !important;
+}
